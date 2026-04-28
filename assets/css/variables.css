@@ -1,0 +1,84 @@
+/* ================================================
+   variables.css – Tokens de design (tema azul odontológico)
+   ================================================ */
+
+:root {
+  /* ── Paleta azul principal ──────────────── */
+  --color-blue:           #1A6FBF;
+  --color-blue-light:     #EAF3FB;
+  --color-blue-mid:       #5BA3D9;
+  --color-blue-dark:      #0D4A82;
+  --color-blue-darker:    #082F52;
+
+  /* ── Tons de apoio ───────────────────────── */
+  --color-teal:           #0EA5A0;
+  --color-teal-light:     #E0F6F5;
+  --color-sky:            #38BDF8;
+  --color-sky-light:      #E0F4FE;
+
+  /* ── Neutros ─────────────────────────────── */
+  --color-white:          #FFFFFF;
+  --color-off-white:      #F7FAFD;
+  --color-gray-100:       #EFF4F9;
+  --color-gray-200:       #D5E3EF;
+  --color-gray-400:       #8AA8C0;
+  --color-gray-600:       #4A6780;
+  --color-gray-900:       #0F2437;
+
+  /* Texto */
+  --color-text-main:      #0F2437;
+  --color-text-muted:     #4A6780;
+  --color-border:         #D5E3EF;
+
+  /* Redes sociais */
+  --color-whatsapp:       #25D366;
+  --color-whatsapp-dark:  #1DA851;
+
+  /* ── Tipografia ───────────────────────────── */
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-body:    'DM Sans', Helvetica, sans-serif;
+
+  --text-xs:   0.7rem;
+  --text-sm:   0.875rem;
+  --text-base: 1rem;
+  --text-lg:   1.1rem;
+  --text-xl:   1.25rem;
+  --text-2xl:  1.6rem;
+  --text-3xl:  2.2rem;
+  --text-4xl:  3.4rem;
+
+  /* ── Espaçamentos ─────────────────────────── */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* ── Bordas e raios ───────────────────────── */
+  --radius-sm:   8px;
+  --radius-md:   16px;
+  --radius-lg:   24px;
+  --radius-pill: 28px;
+  --radius-full: 9999px;
+
+  /* ── Layout ───────────────────────────────── */
+  --container-max: 1200px;
+  --container-pad: clamp(1rem, 4vw, 3rem);
+
+  /* ── Sombras ──────────────────────────────── */
+  --shadow-sm:  0 2px 8px  rgba(13, 74, 130, 0.07);
+  --shadow-md:  0 8px 24px rgba(13, 74, 130, 0.12);
+  --shadow-lg:  0 16px 48px rgba(13, 74, 130, 0.14);
+  --shadow-xl:  0 20px 60px rgba(26, 111, 191, 0.20);
+
+  /* ── Transições ───────────────────────────── */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.25s ease;
+  --transition-slow: 0.4s ease;
+}
