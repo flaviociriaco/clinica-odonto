@@ -27,15 +27,4 @@ Este repositório faz parte do meu portfólio profissional e tem como foco:
 * Apresentar uma solução pronta para profissionais liberais e clínicas que buscam presença digital profissional.
 * Mostrar um workflow moderno que une conhecimento técnico e ferramentas de IA para máxima eficiência no atendimento a clientes.
 
----
 
-### 📩 Contato para Projetos
-
-Estou disponível para novos projetos freelance e parcerias:
-
-* **Portfólio**: [https://clinica-odonto-smoky.vercel.app/](https://clinica-odonto-smoky.vercel.app/)
-* **LinkedIn**: [Seu Link do LinkedIn aqui]
-* **GitHub**: [Seu Link do GitHub aqui]
-
----
-Desenvolvido por **Flávio Ciriaco** 🚀
